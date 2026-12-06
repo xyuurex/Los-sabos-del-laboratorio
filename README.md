@@ -59,17 +59,7 @@ Ejemplo usado en las pruebas:
 - Aviso "Entrada invalida" si se escribe texto en lugar de un número.
 - Datos de cada equipo: código, marca, RAM, disponibilidad y daño.
 
-## Capturas de pantalla
 
-**Registro y listado de equipos**
-
-![Listado de equipos](<img width="1193" height="816" alt="Captura de pantalla 2026-12-06 193920" src="https://github.com/user-attachments/assets/653f860f-ce68-4c5f-8c7e-8cbce36f00dd" />
-)
-
-**Operación que no puede realizarse**
-
-![Mensaje de error](<img width="1161" height="873" alt="Captura de pantalla 2026-12-06 194825" src="https://github.com/user-attachments/assets/011820e7-0b02-4871-88ea-910b6da400b7" />
-)
 
 ## Compilar y ejecutar
 
