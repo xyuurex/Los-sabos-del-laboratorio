@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="los-sabios-del-laboratorio.vcxproj" Id="e1d5767e-665c-47bd-aea0-8d825a6c365f" />
+</Solution>
